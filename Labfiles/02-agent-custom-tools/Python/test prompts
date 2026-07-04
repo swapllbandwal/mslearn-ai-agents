@@ -1,0 +1,14 @@
+Find me the next event I can see from South America and give me the cost for 5 hours of premium telescope time at normal priority.
+
+You should see some output similar to the following:
+code
+
+ AGENT: The next astronomical event you can observe from South America is the Jupiter-Venus Conjunction, taking place on May 1st.
+ The cost for 5 hours of premium telescope time at normal priority for this observation will be $1,875. 
+
+
+#####################
+
+ Generate that information in a report for Bellows College
+
+ quit

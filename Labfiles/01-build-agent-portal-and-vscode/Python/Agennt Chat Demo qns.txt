@@ -1,0 +1,21 @@
+From Foundry Playground :
+ 
+ What's the policy for password resets?
+
+ How do I request new software?
+
+ Can you analyze the system performance data and tell me if there are any concerning trends?
+
+ Create a chart showing CPU usage over time from the performance data
+
+
+
+from VS Code :
+
+What's the policy for password resets?
+Analyze the system performance data and identify any periods where CPU usage exceeded 80%
+
+
+ What are the average, minimum, and maximum values for disk usage in the performance data?
+
+ Find any correlation between high CPU usage and memory usage in the performance data
